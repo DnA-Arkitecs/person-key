@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "person-key"
+version = "1.0.0"
+description = "Privacy-first cross-channel identity resolution with keyed SHA-256 person keys and a fail-closed opt-out graph. Pure stdlib."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Richman Chea" }]
+
+[project.scripts]
+person-key = "person_key.cli:main"
+
+[tool.setuptools]
+packages = ["person_key"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
