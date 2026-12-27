@@ -1,5 +1,10 @@
 # Person Key
 
+[![CI](https://github.com/DnA-Arkitecs/person-key/actions/workflows/ci.yml/badge.svg)](https://github.com/DnA-Arkitecs/person-key/actions/workflows/ci.yml)
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-334155)
+![Zero Runtime Deps](https://img.shields.io/badge/runtime%20deps-0-14532D)
+![License: MIT](https://img.shields.io/badge/license-MIT-334155)
+
 **One human, many addresses, one opt-out.** Person Key normalizes names, aliases, domains, plus-tags and multiple work and personal addresses into deterministic, privacy-safe SHA-256 person keys, links them in an identity graph, and enforces a fail-closed opt-out: a single opt-out blocks every linked address, alias and handle across channels, and every send is refused if any required stop-list is missing or empty. Pure Python standard library; pytest is the only dev dependency. MIT-licensed.
 
 ```bash
