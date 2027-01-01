@@ -1,0 +1,15 @@
+# person-key
+
+> Keyed HMAC-SHA256 cross-channel entity resolution and fail-closed global opt-out graph in pure Python (zero runtime dependencies).
+
+## 1-Command Quickstart
+- Run demo via uvx: `uvx --from git+https://github.com/DnA-Arkitecs/person-key python -m person_key --demo`
+- Install via pip: `pip install git+https://github.com/DnA-Arkitecs/person-key.git`
+
+## Python API
+```python
+from person_key import Hasher, Identity, IdentityGraph, SendGuard, StopList
+```
+- Normalizes Gmail dots, `+tags`, accents, `Last, First`, nicknames (`Bob`/`Robert`), LinkedIn URLs, and E.164-like digits.
+- Stores 64-hex HMAC-SHA256 keys only (zero raw PII serialized).
+- `SendGuard` fails closed (`REFUSE ALL`) if any required stop-list is missing or empty.

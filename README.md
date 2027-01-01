@@ -5,6 +5,13 @@
 ![Zero Runtime Deps](https://img.shields.io/badge/runtime%20deps-0-14532D)
 ![License: MIT](https://img.shields.io/badge/license-MIT-334155)
 
+![person-key terminal demo](assets/demo.svg)
+
+```bash
+# Run instantaneously with zero manual clone via uvx (or read llms.txt for AI agents):
+uvx --from git+https://github.com/DnA-Arkitecs/person-key python -m person_key --demo
+```
+
 **One human, many addresses, one opt-out.** Person Key normalizes names, aliases, domains, plus-tags and multiple work and personal addresses into deterministic, privacy-safe SHA-256 person keys, links them in an identity graph, and enforces a fail-closed opt-out: a single opt-out blocks every linked address, alias and handle across channels, and every send is refused if any required stop-list is missing or empty. Pure Python standard library; pytest is the only dev dependency. MIT-licensed.
 
 ```bash
